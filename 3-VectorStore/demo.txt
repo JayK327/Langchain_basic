@@ -1,0 +1,11 @@
+Monkey patching in Python is a dynamic technique that can change the behavior of the code at run-time. In short, you can modify a class or module at run-time.
+
+Example:
+
+Let’s learn monkey patching with an example. 
+
+We have created a class monkey with a patch() function. We have also created a monk_p function outside the class. 
+
+We will now replace the patch with the monk_p function by assigning monkey.patch to monk_p.
+
+In the end, we will test the modification by creating the object using the monkey class and running the patch() function. 
